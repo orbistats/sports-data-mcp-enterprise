@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orbistats-sports-data": {
+      "command": "/absolute/path/to/.venv/bin/sports-data-mcp",
+      "args": ["--synthetic"]
+    }
+  }
+}

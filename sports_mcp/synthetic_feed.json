@@ -1,0 +1,107 @@
+{
+  "_note": "SYNTHETIC data. Not real matches, not Orbistats output.",
+  "messages": [
+    {
+      "id": 1,
+      "createdAt": "01.01.2027, 12:00:00",
+      "dataProvider": "Orbistats",
+      "orbistats": true,
+      "data": {
+        "orbistatsId": "SYN-1",
+        "dataType": "Livescore",
+        "name": "Synthetic United vs Sample City",
+        "sport": "Football",
+        "league": "Synthetic League",
+        "status": "live",
+        "live": true,
+        "startDate": "01.01.2027, 11:30:00",
+        "lastUpdate": "01.01.2027, 12:00:00",
+        "participants": [
+          {
+            "name": "Synthetic United",
+            "position": "1"
+          },
+          {
+            "name": "Sample City",
+            "position": "2"
+          }
+        ],
+        "score": {
+          "currentPeriodName": "2",
+          "totalHomeScore": 2,
+          "totalAwayScore": 1
+        }
+      }
+    },
+    {
+      "id": 2,
+      "createdAt": "01.01.2027, 12:00:00",
+      "dataProvider": "Orbistats",
+      "orbistats": true,
+      "data": {
+        "orbistatsId": "SYN-1",
+        "dataType": "InPlay",
+        "name": "Synthetic United vs Sample City",
+        "sport": "Football",
+        "league": "Synthetic League",
+        "status": "live",
+        "live": true,
+        "startDate": "01.01.2027, 11:30:00",
+        "lastUpdate": "01.01.2027, 12:00:00",
+        "participants": [
+          {
+            "name": "Synthetic United",
+            "position": "1"
+          },
+          {
+            "name": "Sample City",
+            "position": "2"
+          }
+        ],
+        "score": "",
+        "markets": [
+          {
+            "providerMarket": "Synthetic Match Winner",
+            "open": true,
+            "bets": [
+              {
+                "name": "1",
+                "line": "",
+                "price": "1.50"
+              },
+              {
+                "name": "X",
+                "line": "",
+                "price": "3.80"
+              },
+              {
+                "name": "2",
+                "line": "",
+                "price": "6.20"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "createdAt": "01.01.2027, 12:00:00",
+      "dataProvider": "Orbistats",
+      "orbistats": true,
+      "data": {
+        "orbistatsId": "SYN-2",
+        "dataType": "PreMatch",
+        "name": "Demo Strikers vs Mock Royals",
+        "sport": "Cricket",
+        "league": "Synthetic League",
+        "status": "prematch",
+        "live": false,
+        "startDate": "01.01.2027, 11:30:00",
+        "lastUpdate": "01.01.2027, 12:00:00",
+        "score": "",
+        "markets": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sports-data-mcp-enterprise"
+version = "0.1.0"
+description = "Read-only MCP server for sports data with guardrails"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["mcp>=2.4,<3", "mcp-types>=2.4,<3", "pydantic>=2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+sports-data-mcp = "sports_mcp.server:main"
+
+[tool.setuptools]
+packages = ["sports_mcp"]
+
+[tool.setuptools.package-data]
+sports_mcp = ["synthetic_feed.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
